@@ -8,6 +8,9 @@ on:
     types: ["opened", "synchronize", "reopened"]
   create:
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
